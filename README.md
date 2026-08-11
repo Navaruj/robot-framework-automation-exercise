@@ -75,3 +75,9 @@ Test cases describe business behavior. Browser actions and locators are kept in 
 ## Application under test
 
 Automation Exercise is a public practice website. This repository is an independent learning project and is not affiliated with the site owner.
+
+## Current test coverage
+
+- Product search
+- Add product to cart
+- Invalid login credentials
