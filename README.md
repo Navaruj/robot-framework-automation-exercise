@@ -1,6 +1,6 @@
-# Robot Framework E-commerce Test Automation
+# Foundational Robot Framework E-commerce Test Automation
 
-> Learning portfolio project by Navaruj.
+> Foundational Selenium automation learning portfolio by Navaruj.
 
 Portfolio project demonstrating maintainable web UI automation for the [Automation Exercise](https://automationexercise.com/) demo e-commerce application.
 
